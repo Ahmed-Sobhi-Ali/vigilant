@@ -1,0 +1,9 @@
+[package]
+name = "vigilant"
+version = "0.1.0"
+edition = "2024"
+authors = ["Ahmed Sobhi"]
+description = "A rootless-first, security-focused OCI container runtime."
+publish = false
+
+[dependencies]
